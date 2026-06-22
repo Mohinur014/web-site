@@ -1,0 +1,24 @@
+
+.ota{
+  display:flex;
+  justify-content:space-between;
+  align-items:center;
+  gap:10px;
+}
+.bola2{
+  background-color:lightgray;
+  padding:10px;
+}
+.bola1{
+  background-color:lightgray;
+}
+footer{
+  display:flex;
+  justify-content:center;
+  align-items:center;
+}
+img{
+  display:flex;
+  justify-content: center;
+  align-items: center;
+}
